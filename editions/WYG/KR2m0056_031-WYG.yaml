@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0056/WYG/v1/juan/31
+seq: 31
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0056_WYG_031-1a, image: WYG0673/WYG0673-0648c.png}
+body:
+  text: 營造法式卷三十一宋李誡撰大木作制度圖様下殿閣地盤分槽第十殿堂等八鋪作副階六鋪作雙槽斗底槽凖此下雙槽同草架側様第十一殿堂等七鋪作副階五鋪作雙槽草架側様第十二殿堂等五鋪作副階四鋪作單槽草架側様第十三殿堂等六鋪作分心槽草架側様第十四㕔堂等自十架椽至四架椽間縫内用梁柱第十五營造法式卷三十一
+  hash: sha256:ce791c7bbaf6aa1063abbecd146c078645153a2cf54c1bfb0c3636922cc10724
+metadata:
+  title: 營造法式
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:53:23.798251'
+  juan_title: 卷三十一
+  source:
+    repository: kanripo
+    path: KR2m0056/KR2m0056_031.txt
+hash: sha256:344d8b03d5f114b20b9ebe15398f49045138d18f47ff5ddfd5b92f32e008f4ab

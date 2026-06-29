@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0056/krp/v1/juan/30
+seq: 30
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0056_WYG_030-1a, image: WYG0673/WYG0673-0637c.png}
+body:
+  text: 營造法式卷三十宋李誡撰大木作制度圖樣上栱枓等卷殺第一梁柱等卷殺第二下昂工昂出跳分數第三舉折屋舍分數第四絞割鋪作栱昂科等所用卯口第五梁額等卯口第六合柱鼓卯第七摶縫襻間第八鋪作轉角正樣第九營造法式卷三十
+  hash: sha256:a85ec58a8d1511a1dfc586e635c2304b0f2fcba1a73994a111a07bfd75305b4e
+metadata:
+  title: 營造法式
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:53:23.798251'
+  juan_title: 卷三十
+  source:
+    repository: kanripo
+    path: KR2m0056/KR2m0056_030.txt
+hash: sha256:0c109899024c34c69a07cd81a37be24d2ca89d235b166a37710214dc69084192

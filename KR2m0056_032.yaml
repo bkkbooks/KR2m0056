@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0056/krp/v1/juan/32
+seq: 32
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0056_WYG_032-1a, image: WYG0673/WYG0673-0660a.png}
+body:
+  text: 營造法式卷三十二宋李誡撰小木作制度圖樣門窗格子門等第一垂魚附平棊鉤闌等第二殿閣門亭等牌第三佛道帳經藏第四雕木作制度圖樣混作第一栱眼內雕插第二格子門等腰華版第三平棊華盤第四雲栱等雜樣第五營造法式卷三十二
+  hash: sha256:a6cefc5dfb778fb6fb0830c7ea6369d81d888d1f126750a0a324e89f202f0ec0
+metadata:
+  title: 營造法式
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:53:23.798251'
+  juan_title: 卷三十二
+  source:
+    repository: kanripo
+    path: KR2m0056/KR2m0056_032.txt
+hash: sha256:48a2896fd79a5a872c537c70eba96c4271c4e43fa05fcc69eb54a7ad8cd38c92

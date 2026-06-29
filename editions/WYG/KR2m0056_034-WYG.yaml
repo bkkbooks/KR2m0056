@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0056/WYG/v1/juan/34
+seq: 34
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0056_WYG_034-1a, image: WYG0673/WYG0673-0690c.png}
+body:
+  text: 營造法式卷三十四宋李誡撰彩畫作制度圖樣下五彩遍裝名件第十一碾玉裝名件第十二青緑疊暈棱間裝名件第十三三暈帶紅棱間裝名件第十四兩暈棱間内畫松文裝名件第十五解緑結華裝名件第十六解綠裝附刷飾制度圖樣丹粉刷飾名件第一黄土刷飾名件第二營造法式卷三十四
+  hash: sha256:97eec1537f87a9e36fac816e61edd6893728e7f667c07e182b1cac9162729b2d
+metadata:
+  title: 營造法式
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:53:23.798251'
+  juan_title: 卷三十四
+  source:
+    repository: kanripo
+    path: KR2m0056/KR2m0056_034.txt
+hash: sha256:d15a2e063f6d033ac3e26aa236ae599dd8426c6e374e967ff077199cdbd06ad6

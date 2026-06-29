@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0056/krp/v1/juan/33
+seq: 33
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0056_WYG_033-1a, image: WYG0673/WYG0673-0676c.png}
+body:
+  text: 營造法式卷三十三宋李誡撰彩畫作制度圖樣上五彩雜華第一五彩瑣文第二飛仙及飛走等第三騎跨仙真第四五彩額柱第五五彩平棊第六碾玉雜華第七碾玉瑣文第八碾玉額柱第九碾玉平棊第十營造法式卷三十三
+  hash: sha256:d8a18b9a1b3703232eb5f3214f221c6374b3c35a8771cb23bc92e33f3fdf55ee
+metadata:
+  title: 營造法式
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:53:23.798251'
+  juan_title: 卷三十三
+  source:
+    repository: kanripo
+    path: KR2m0056/KR2m0056_033.txt
+hash: sha256:d8476ccc7a9e123aba2834f8dfcdda11ba6a3630a2b93f36ab2946e10123f30d

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0056/WYG/v1/juan/29
+seq: 29
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0056_WYG_029-1a, image: WYG0673/WYG0673-0629c.png}
+body:
+  text: 營造法式卷二十九宋李誡撰總例圖様圜方方圜圖壕寨制度圖様景表版等第一水平真尺第二石作制度圖様杜礎角石等第一踏道螭首第二殿内鬬八第三鉤闌門砧第四流盃渠第五營造法式卷二十九
+  hash: sha256:84fd449cf28779f3460194e22c5c74029bc2bc51f331b8e85b1ec9f1526958ac
+metadata:
+  title: 營造法式
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:53:23.798251'
+  juan_title: 卷二十九
+  source:
+    repository: kanripo
+    path: KR2m0056/KR2m0056_029.txt
+hash: sha256:2cedf6c8a5cdb86c5cf4b0558f98c559b08a759b0b05c45a23655bb9738f6490
