@@ -53,14 +53,12 @@ markers:
       ', id: KR2m0056_krp_034-bkkkrnewl9}
   - {type: line-break, offset: 61, content: '', id: KR2m0056_WYG_034-1b01}
   - {type: indent, offset: 61, content: 　　　　, id: KR2m0056_krp_034-bkkind10}
-  - {type: substitution, offset: 65, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
   - {type: 'kr:newline', offset: 75, content: '
 
       ', id: KR2m0056_krp_034-bkkkrnewl10}
   - {type: line-break, offset: 75, content: '', id: KR2m0056_WYG_034-1b02}
   - {type: indent, offset: 75, content: 　　　　, id: KR2m0056_krp_034-bkkind11}
   - {type: punctuation, offset: 85, content: (, id: KR2m0056_krp_034-bkkpn1}
-  - {type: substitution, offset: 86, original: 綠, replacement: 緑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4558}}
   - {type: punctuation, offset: 87, content: /, id: KR2m0056_krp_034-bkkpn2}
   - {type: punctuation, offset: 89, content: ), id: KR2m0056_krp_034-bkkpn3}
   - {type: 'kr:newline', offset: 89, content: '
@@ -78,7 +76,6 @@ markers:
       ', id: KR2m0056_krp_034-bkkkrnewl13}
   - {type: line-break, offset: 103, content: '', id: KR2m0056_WYG_034-1b05}
   - {type: indent, offset: 103, content: 　　　　, id: KR2m0056_krp_034-bkkind14}
-  - {type: substitution, offset: 103, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
   - {type: 'kr:newline', offset: 111, content: '
 
       ', id: KR2m0056_krp_034-bkkkrnewl14}
@@ -276,4 +273,4 @@ markers:
 
       ', id: KR2m0056_krp_034-bkkkrnewl62}
   back: []
-hash: sha256:ffc8a733a7e9ace1dbd839fe2007c71c15016796d1c3e7a75fe42021e558969b
+hash: sha256:f5bdc77878702b99bad3ea196693d2b945015381166ca61b97244234c8312c61

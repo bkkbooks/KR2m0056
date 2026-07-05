@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2m0056_WYG_030-1a, image: WYG0673/WYG0673-0637c.png}
 body:
-  text: 營造法式卷三十宋李誡撰大木作制度圖樣上栱枓等卷殺第一梁柱等卷殺第二下昂工昂出跳分數第三舉折屋舍分數第四絞割鋪作栱昂科等所用卯口第五梁額等卯口第六合柱鼓卯第七摶縫襻間第八鋪作轉角正樣第九營造法式卷三十
-  hash: sha256:a85ec58a8d1511a1dfc586e635c2304b0f2fcba1a73994a111a07bfd75305b4e
+  text: 營造法式卷三十宋李誡撰大木作制度圖様上栱枓等卷殺第一梁柱等卷殺第二下昂工昂出跳分數第三舉折屋舍分數第四絞割鋪作栱昂科等所用夘口第五梁額等卯口第六合柱鼓夘第七摶縫襻間第八鋪作轉角正様第九營造法式卷三十
+  hash: sha256:945af58086e5c403bb4edebe3e062c8f621851c7bbd1731d0d0249de1e3f7b17
 metadata:
   title: 營造法式
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2m0056/KR2m0056_030.txt
-hash: sha256:0c109899024c34c69a07cd81a37be24d2ca89d235b166a37710214dc69084192
+hash: sha256:41902bbb5512b5c7d10e56c7dd35ca3e9b16725ffff93c74b86f075d3b5bb69e
