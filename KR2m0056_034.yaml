@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2m0056_WYG_034-1a, image: WYG0673/WYG0673-0690c.png}
 body:
-  text: 營造法式卷三十四宋李誡撰彩畫作制度圖樣下五彩遍裝名件第十一碾玉裝名件第十二青緑疊暈棱間裝名件第十三三暈帶紅棱間裝名件第十四兩暈棱間内畫松文裝名件第十五解緑結華裝名件第十六解綠裝附刷飾制度圖樣丹粉刷飾名件第一黄土刷飾名件第二營造法式卷三十四
-  hash: sha256:97eec1537f87a9e36fac816e61edd6893728e7f667c07e182b1cac9162729b2d
+  text: 營造法式卷三十四宋李誡撰彩畫作制度圖樣下五彩遍裝名件第十一碾玉裝名件第十二青緑疊暈稜間裝名件第十三三暈帶紅稜間裝名件第十四兩暈稜間內畫松文裝名件第十五解緑結華裝名件第十六解緑裝附刷飾制度圖樣丹粉刷飾名件第一黃土刷飾名件第二營造法式卷三十四
+  hash: sha256:1de686d980c47f37637228f611c724177a0d172133c90e491fae66dab68a3c00
 metadata:
   title: 營造法式
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2m0056/KR2m0056_034.txt
-hash: sha256:77ca989d6230950e6d39035f474cf57133534bc4b51bab318ba50045f4d2a9d3
+hash: sha256:6af01631acb4c41c3217aade053b4c91248f0cfdc900d9547505370974243dc7

@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2m0056_WYG_029-1a, image: WYG0673/WYG0673-0629c.png}
 body:
-  text: 營造法式卷二十九宋李誡撰總例圖様圜方方圜圖壕寨制度圖様景表版等第一水平真尺第二石作制度圖様杜礎角石等第一踏道螭首第二殿内鬬八第三鉤闌門砧第四流盃渠第五營造法式卷二十九
-  hash: sha256:84fd449cf28779f3460194e22c5c74029bc2bc51f331b8e85b1ec9f1526958ac
+  text: 營造法式卷二十九宋李誡撰總例圖樣圜方方圜圖壕寨制度圖樣景表版等第一水平真尺第二石作制度圖樣杜礎角石等第一踏道螭首第二殿內鬬八第三鉤闌門砧第四流杯渠第五營造法式卷二十九
+  hash: sha256:3ec5dea3915277b556391e34959a151977577b5b5b43682276b58d63f62f2169
 metadata:
   title: 營造法式
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2m0056/KR2m0056_029.txt
-hash: sha256:3986400c98f68061f32becb5f697b6b8582a786562ab2493bbdd4e9e8bdce4aa
+hash: sha256:accb719d8c19ec3c87d2e8be75f6700cc8ce7e047b34f1f49dde59a888ff7de3
